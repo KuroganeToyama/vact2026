@@ -1,0 +1,12 @@
+[project]
+name = "vact2026"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "folium>=1.0.0",
+    "geopandas>=1.2.1",
+    "mapclassify>=2.11.0",
+    "matplotlib>=3.11.2",
+]

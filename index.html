@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Số thí sinh V-ACT 2026 theo tỉnh thành</title>
+<style>
+  html, body { margin: 0; height: 100%; }
+  body { display: flex; flex-direction: column; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+  nav { display: flex; gap: 4px; padding: 8px 12px 0; border-bottom: 1px solid #c8c8c8;
+         overflow-x: auto; flex: 0 0 auto; }
+  .tab { padding: 8px 14px; border: 1px solid transparent; border-bottom: none; border-radius: 6px 6px 0 0;
+          color: #666666; text-decoration: none; white-space: nowrap; font-size: 14px; }
+  .tab:hover { color: #222222; background: #f3f3f3; }
+  .tab.active { color: #222222; font-weight: 600; border-color: #c8c8c8; background: #ffffff;
+                 margin-bottom: -1px; }
+  iframe { flex: 1 1 auto; width: 100%; border: 0; }
+</style>
+</head>
+<body>
+  <nav>
+    <a class="tab" href="#register_sess_01" data-src="maps/register_sess_01.html">Đăng ký đợt 1</a>
+    <a class="tab" href="#participate_sess_01" data-src="maps/participate_sess_01.html">Dự thi đợt 1</a>
+    <a class="tab" href="#register_sess_02" data-src="maps/register_sess_02.html">Đăng ký đợt 2</a>
+    <a class="tab" href="#participate_sess_02" data-src="maps/participate_sess_02.html">Dự thi đợt 2</a>
+    <a class="tab" href="#participate_all_sess" data-src="maps/participate_all_sess.html">Dự thi cả hai đợt</a>
+  </nav>
+  <iframe id="map" title="Số thí sinh V-ACT 2026 theo tỉnh thành"></iframe>
+<script>
+  const tabs = [...document.querySelectorAll(".tab")];
+  const frame = document.getElementById("map");
+  function show() {
+    const id = location.hash.slice(1);
+    const tab = tabs.find(t => t.getAttribute("href") === "#" + id) || tabs[0];
+    tabs.forEach(t => t.classList.toggle("active", t === tab));
+    if (frame.getAttribute("src") !== tab.dataset.src) frame.src = tab.dataset.src;
+  }
+  window.addEventListener("hashchange", show);
+  show();
+</script>
+</body>
+</html>
