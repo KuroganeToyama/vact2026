@@ -24,7 +24,7 @@ def main():
                  out_path=HERE / "maps" / f"{column}.html")
         pages.append((tab, f"maps/{column}.html"))
 
-    make_index(pages, HERE / "index.html", title="Thí sinh V-ACT 2026 theo tỉnh")
+    make_index(pages, HERE / "index.html", title="Số thí sinh V-ACT 2026 theo tỉnh thành")
 
 
 if __name__ == "__main__":

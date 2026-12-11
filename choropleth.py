@@ -146,7 +146,7 @@ def _overlay_html(title: str, subtitle: str | None, label: str, vmin: float, vma
   <div style="margin-top: 6px; display: flex; align-items: center; gap: 6px">
     <span style="display: inline-block; width: 12px; height: 12px; background: {NO_DATA_COLOR}"></span>Không có số liệu
   </div>
-  <div style="color: {MUTED_TEXT_COLOR}; margin-top: 4px">Di chuột vào tỉnh để xem số liệu</div>
+  <div style="color: {MUTED_TEXT_COLOR}; margin-top: 4px">Di chuột vào tỉnh/thành phố để xem số liệu</div>
 </div>
 """
 
